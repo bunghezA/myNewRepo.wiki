@@ -1,0 +1,3 @@
+Welcome to the myNewRepo wiki!
+This is created only for purpose to **learn some commands** to manage a remore repository!
+
